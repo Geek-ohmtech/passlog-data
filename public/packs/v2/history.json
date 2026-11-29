@@ -126,12 +126,6 @@
    "firstPublished": "2026-11-22T15:43:04+09:00",
    "unreferencedSince": "2026-11-25T17:27:24+09:00"
   },
-  "entry.c53eae04.json": {
-   "dataset": "entry",
-   "sha256": "c53eae0494d16c9b360737929a9775148c6378988cd39584d9015acf375f41b4",
-   "firstPublished": "2026-11-19T05:27:59+09:00",
-   "unreferencedSince": "2026-11-22T15:43:04+09:00"
-  },
   "entry.dd7b075f.json": {
    "dataset": "entry",
    "sha256": "dd7b075fa5da610801ba364f63241dbd0f86571355777077093c0a59eda97fd6",
