@@ -257,12 +257,6 @@
    "sha256": "785855c2a54409eabfff492023b352f2af6ee0d16dba0ff108c4d5b44c3a6ee7",
    "firstPublished": "2026-11-28T12:35:24+09:00"
   },
-  "kr-restaurants.849de6ef.json": {
-   "dataset": "kr-restaurants",
-   "sha256": "849de6ef58bb7628b1446757bdd4993da646070e31142e142291da042413907b",
-   "firstPublished": "2026-11-23T08:48:56+09:00",
-   "unreferencedSince": "2026-11-23T11:01:27+09:00"
-  },
   "kr-restaurants.a47bf6e2.json": {
    "dataset": "kr-restaurants",
    "sha256": "a47bf6e2812c5fe2145e86dc00b4ca9ed2f4ea62c0d6086f9c453abfdc53979c",
