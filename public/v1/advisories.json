@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T11:17:15+09:00",
+ "asOf": "2026-12-03T16:09:38+09:00",
  "countries": {
   "AD": {
    "banned": false,
@@ -3747,53 +3747,22 @@
   },
   "MX": {
    "banned": false,
-   "baselineNote": "멕시코시티·칸쿤(킨타나로오)·과달라하라(할리스코) 등 나머지 전역 2단계(여행자제).",
    "baselineRank": 2.0,
    "baselineSpecial": false,
    "confidence": "high",
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 3,
+   "mofaHistSeq": 4,
    "mofaNtnCd": "58",
    "mofaRaw": {
     "2": "3단계 지정 지역을 제외한 지역",
-    "3": "치아파스주, 시날로아주",
-    "special": "과나후아토주"
+    "3": "치아파스주, 시날로아주"
    },
-   "mofaRecordUpdated": "2026-05-22",
+   "mofaRecordUpdated": "2026-12-02",
    "nameEn": "Mexico",
    "nameKo": "멕시코",
    "regions": [
-    {
-     "level": null,
-     "match": {
-      "bbox": [
-       [
-        19.9,
-        -102.1,
-        21.85,
-        -100.45
-       ],
-       [
-        20.75,
-        -100.45,
-        21.85,
-        -99.65
-       ]
-      ],
-      "names": [
-       "Guanajuato"
-      ],
-      "type": "admin1"
-     },
-     "nameEn": "Guanajuato State",
-     "nameKo": "과나후아토 주",
-     "note": "2026-02-24 15:00 할리스코·과나후아토 특별여행주의보(카르텔 수장 사살 후 폭력) → 2026-05-22 할리스코 해제(2단계 환원), 과나후아토 연장 → 2026-09-04 연장.",
-     "rank": 2.5,
-     "since": "2026-02-24",
-     "special": true
-    },
     {
      "level": 3,
      "match": {
@@ -3808,8 +3777,8 @@
       ],
       "type": "admin1"
      },
-     "nameEn": "Chiapas State",
-     "nameKo": "치아파스 주",
+     "nameEn": null,
+     "nameKo": "치아파스주",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -3829,8 +3798,8 @@
       ],
       "type": "admin1"
      },
-     "nameEn": "Sinaloa State",
-     "nameKo": "시날로아 주",
+     "nameEn": null,
+     "nameKo": "시날로아주",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -3838,15 +3807,10 @@
     }
    ],
    "sourceUrls": [
-    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.0404.go.kr/travelAlert/apntStatus/specialTravelCutn",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376925",
-    "https://www.0404.go.kr/bbs/travelAlertAjmt/ATC0000000048517/detail",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377546"
+    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
-   "special": true,
-   "specialScope": "partial",
-   "summaryKo": "대부분 지역 2단계 여행자제 · 일부 3단계 출국권고 · 일부 특별여행주의보"
+   "special": false,
+   "summaryKo": "대부분 지역 2단계 여행자제 · 일부 3단계 출국권고"
   },
   "MY": {
    "banned": false,
@@ -4109,19 +4073,82 @@
    "baselineSpecial": false,
    "confidence": "high",
    "level": 1,
-   "maxLevel": 1,
+   "maxLevel": 2,
    "mofaContinent": "서남아시아태평양",
-   "mofaHistSeq": 5,
+   "mofaHistSeq": 8,
    "mofaNtnCd": "22",
    "mofaRaw": {
-    "1": "특별여행주의보를 제외한 전 지역",
-    "special": "룸비니 주,코시 주,간다키 주,바그마티 주"
+    "1": "특별여행주의보 및 2단계 지정 지역 외 전 지역",
+    "2": "룸비니 주,코시 주,간다키 주",
+    "special": "바그마티 주"
    },
-   "mofaRecordUpdated": "2026-08-28",
+   "mofaRecordUpdated": "2026-12-03",
    "nameEn": "Nepal",
    "nameKo": "네팔",
-   "notes": "2026-08-26 대규모 홍수 → 2026-08-28 22:00 4개 주 특별여행주의보(통상 90일 이내). 그 전 2026-06-30에 전역 1단계로 하향됐었음.",
    "regions": [
+    {
+     "level": 2,
+     "match": {
+      "bbox": [
+       27.3,
+       81.6,
+       28.6,
+       83.8
+      ],
+      "names": [
+       "Lumbini"
+      ],
+      "type": "admin1"
+     },
+     "nameEn": null,
+     "nameKo": "룸비니 주",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    },
+    {
+     "level": 2,
+     "match": {
+      "bbox": [
+       26.35,
+       86.1,
+       28.15,
+       88.2
+      ],
+      "names": [
+       "Koshi"
+      ],
+      "type": "admin1"
+     },
+     "nameEn": null,
+     "nameKo": "코시 주",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    },
+    {
+     "level": 2,
+     "match": {
+      "bbox": [
+       27.5,
+       83.3,
+       29.4,
+       84.9
+      ],
+      "names": [
+       "Gandaki"
+      ],
+      "type": "admin1"
+     },
+     "nameEn": null,
+     "nameKo": "간다키 주",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    },
     {
      "level": null,
      "match": {
@@ -4136,86 +4163,21 @@
       ],
       "type": "admin1"
      },
-     "nameEn": "Bagmati Province (Kathmandu)",
+     "nameEn": null,
      "nameKo": "바그마티 주",
      "note": null,
      "rank": 2.5,
-     "since": "2026-08-28",
-     "special": true
-    },
-    {
-     "level": null,
-     "match": {
-      "bbox": [
-       27.5,
-       83.3,
-       29.4,
-       84.9
-      ],
-      "names": [
-       "Gandaki"
-      ],
-      "type": "admin1"
-     },
-     "nameEn": "Gandaki Province (Pokhara, Annapurna)",
-     "nameKo": "간다키 주",
-     "note": null,
-     "rank": 2.5,
-     "since": "2026-08-28",
-     "special": true
-    },
-    {
-     "level": null,
-     "match": {
-      "bbox": [
-       26.35,
-       86.1,
-       28.15,
-       88.2
-      ],
-      "names": [
-       "Koshi"
-      ],
-      "type": "admin1"
-     },
-     "nameEn": "Koshi Province (Everest region east)",
-     "nameKo": "코시 주",
-     "note": null,
-     "rank": 2.5,
-     "since": "2026-08-28",
-     "special": true
-    },
-    {
-     "level": null,
-     "match": {
-      "bbox": [
-       27.3,
-       81.6,
-       28.6,
-       83.8
-      ],
-      "names": [
-       "Lumbini"
-      ],
-      "type": "admin1"
-     },
-     "nameEn": "Lumbini Province",
-     "nameKo": "룸비니 주",
-     "note": null,
-     "rank": 2.5,
-     "since": "2026-08-28",
+     "since": null,
      "special": true
     }
    ],
    "sourceUrls": [
     "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.0404.go.kr/travelAlert/apntStatus/specialTravelCutn",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377528",
-    "https://www.0404.go.kr/bbs/travelAlertAjmt/ATC0000000048628/detail"
+    "https://www.0404.go.kr/travelAlert/apntStatus/specialTravelCutn"
    ],
    "special": true,
    "specialScope": "partial",
-   "summaryKo": "대부분 지역 1단계 여행유의 · 일부 특별여행주의보"
+   "summaryKo": "대부분 지역 1단계 여행유의 · 일부 2단계 여행자제 · 일부 특별여행주의보"
   },
   "NR": {
    "banned": false,
@@ -5443,29 +5405,26 @@
   },
   "SV": {
    "banned": false,
-   "baselineRank": 2.5,
-   "baselineSpecial": true,
+   "baselineRank": 2.0,
+   "baselineSpecial": false,
    "confidence": "high",
    "level": 2,
-   "levelInferred": true,
    "maxLevel": 2,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 1,
+   "mofaHistSeq": 2,
    "mofaNtnCd": "157",
    "mofaRaw": {
-    "special": "전 지역"
+    "2": "전 지역"
    },
-   "mofaRecordUpdated": "2025-07-08",
+   "mofaRecordUpdated": "2026-12-02",
    "nameEn": "El Salvador",
    "nameKo": "엘살바도르",
    "regions": [],
    "sourceUrls": [
-    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.0404.go.kr/travelAlert/apntStatus/specialTravelCutn"
+    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
-   "special": true,
-   "specialScope": "all",
-   "summaryKo": "전역 특별여행주의보"
+   "special": false,
+   "summaryKo": "2단계 여행자제"
   },
   "SY": {
    "banned": true,
@@ -11248,7 +11207,7 @@
   "RE": "FR",
   "VI": "US"
  },
- "rawSnapshotSha256": "f14facf4a55c2415d3911dc12690237dd6406ac2555470652ff4b5cfce77b3ab",
+ "rawSnapshotSha256": "5b94de75b1a4bc18d06ac7acc21be3211393b7afab1ee95191a0a3354454d4db",
  "restrictions": {
   "reviewedAt": "2026-10-20",
   "special": {

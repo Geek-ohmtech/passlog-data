@@ -8,14 +8,14 @@
  },
  "advisory": {
   "level": 2,
-  "special": true,
+  "special": false,
   "banned": false,
-  "note": "전역 특별여행주의보",
+  "note": null,
   "maxLevel": 2,
-  "regionsSummary": "전역 특별여행주의보"
+  "regionsSummary": "2단계 여행자제"
  },
  "sources": [
   "외교부 해외안전여행"
  ],
- "generatedAt": "2026-10-22T13:40:25+09:00"
+ "generatedAt": "2026-12-03T16:09:35+09:00"
 }
