@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "sequence": 150,
- "packVersion": "2026.12.05-1209",
- "publishedAt": "2026-12-05T12:09:54+09:00",
+ "sequence": 151,
+ "packVersion": "2026.12.05-1639",
+ "publishedAt": "2026-12-05T16:39:49+09:00",
  "minAppVersion": "1.0.0",
  "baseURL": "datasets/",
  "datasets": {
@@ -16,11 +16,11 @@
    "staleAfterHours": 48
   },
   "entry": {
-   "path": "entry.a860e9dc.json",
-   "sha256": "a860e9dca9ebbe111a1c9c2c3fb0c371c317fecdc8e508a9983aebda662a486b",
+   "path": "entry.9ebf6311.json",
+   "sha256": "9ebf6311bc0ef40c2bc98c6f4761b0769e5f4b8e2fe88865f5110b42265d1d00",
    "size": 28519,
    "schema": 1,
-   "dataAsOf": "2026-12-02T11:17:11+09:00",
+   "dataAsOf": "2026-12-05T16:39:49+09:00",
    "ttlHours": 6,
    "staleAfterHours": 168.0
   },
