@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 151,
+ "lastSequence": 152,
  "files": {
   "advisories.0ae2985a.json": {
    "dataset": "advisories",
@@ -15,16 +15,16 @@
    "firstPublished": "2026-12-01T10:55:57+09:00",
    "unreferencedSince": "2026-12-02T11:17:11+09:00"
   },
-  "advisories.4a6c72d0.json": {
+  "advisories.258a1b9e.json": {
    "dataset": "advisories",
-   "sha256": "4a6c72d03fcf2fdd5918bab619ca50a13dbb9c334def458a9cbe3cfdc07a0527",
-   "firstPublished": "2026-11-28T06:13:26+09:00",
-   "unreferencedSince": "2026-11-29T04:58:15+09:00"
+   "sha256": "258a1b9e21a99ec6d08a6cda919eb7f36443338c85aa40ec1fcc6b0841c3a5e6",
+   "firstPublished": "2026-12-06T05:26:18+09:00"
   },
   "advisories.715658ce.json": {
    "dataset": "advisories",
    "sha256": "715658ce9e3b2bfca4e9065e286dd93faf965569e119ec9153d00732474c7531",
-   "firstPublished": "2026-12-05T05:46:32+09:00"
+   "firstPublished": "2026-12-05T05:46:32+09:00",
+   "unreferencedSince": "2026-12-06T05:26:18+09:00"
   },
   "advisories.862fb772.json": {
    "dataset": "advisories",
@@ -89,12 +89,6 @@
    "dataset": "dish-wiki",
    "sha256": "002c66c9d545b04ff3e66984b52180a3db0c3160e18c2ec02816058420be1297",
    "firstPublished": "2026-11-27T01:20:39+09:00"
-  },
-  "entry.4b5f3da1.json": {
-   "dataset": "entry",
-   "sha256": "4b5f3da1700aaa8f0c9cdf8cafd08a16ef90d1b38481cba08a830ab839da959f",
-   "firstPublished": "2026-11-25T17:27:24+09:00",
-   "unreferencedSince": "2026-11-29T04:58:15+09:00"
   },
   "entry.9ebf6311.json": {
    "dataset": "entry",
