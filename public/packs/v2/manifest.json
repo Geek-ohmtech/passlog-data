@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "sequence": 152,
- "packVersion": "2026.12.06-0526",
- "publishedAt": "2026-12-06T05:26:18+09:00",
+ "sequence": 153,
+ "packVersion": "2026.12.06-1149",
+ "publishedAt": "2026-12-06T11:49:34+09:00",
  "minAppVersion": "1.0.0",
  "baseURL": "datasets/",
  "datasets": {
@@ -50,11 +50,11 @@
    "ttlHours": 168.0
   },
   "kr-festivals": {
-   "path": "kr-festivals.aafb92c4.json",
-   "sha256": "aafb92c40c4709b6515bda77e4637aba7337cefd7f8d181454187c4641a72b00",
-   "size": 23943,
+   "path": "kr-festivals.09c48044.json",
+   "sha256": "09c4804423f9de6eaeb9e3a2e7972276ee41c0c0633b7080075e80f5939c38f7",
+   "size": 23472,
    "schema": 1,
-   "dataAsOf": "2026-12-05T12:16:27+09:00",
+   "dataAsOf": "2026-12-06T11:52:33+09:00",
    "ttlHours": 24,
    "staleAfterHours": 168.0
   },

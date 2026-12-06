@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 152,
+ "lastSequence": 153,
  "files": {
   "advisories.0ae2985a.json": {
    "dataset": "advisories",
@@ -146,6 +146,11 @@
    "firstPublished": "2026-11-28T12:35:24+09:00",
    "unreferencedSince": "2026-12-01T19:15:22+09:00"
   },
+  "kr-festivals.09c48044.json": {
+   "dataset": "kr-festivals",
+   "sha256": "09c4804423f9de6eaeb9e3a2e7972276ee41c0c0633b7080075e80f5939c38f7",
+   "firstPublished": "2026-12-06T11:49:34+09:00"
+  },
   "kr-festivals.4497bb1c.json": {
    "dataset": "kr-festivals",
    "sha256": "4497bb1cbfb4bed403d73585cc1b5a276131ee44b396f0c555452b084b070f99",
@@ -179,13 +184,8 @@
   "kr-festivals.aafb92c4.json": {
    "dataset": "kr-festivals",
    "sha256": "aafb92c40c4709b6515bda77e4637aba7337cefd7f8d181454187c4641a72b00",
-   "firstPublished": "2026-12-05T12:09:54+09:00"
-  },
-  "kr-festivals.f1f994e7.json": {
-   "dataset": "kr-festivals",
-   "sha256": "f1f994e7760450cd6da68cc3c98fe99a4570a74ce31b5aeb9cd05da412fd7a62",
-   "firstPublished": "2026-11-28T12:35:24+09:00",
-   "unreferencedSince": "2026-11-29T11:41:34+09:00"
+   "firstPublished": "2026-12-05T12:09:54+09:00",
+   "unreferencedSince": "2026-12-06T11:49:34+09:00"
   },
   "kr-places.492fe51d.json": {
    "dataset": "kr-places",
