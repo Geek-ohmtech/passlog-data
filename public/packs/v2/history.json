@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 155,
+ "lastSequence": 156,
  "files": {
   "advisories.0ae2985a.json": {
    "dataset": "advisories",
@@ -255,6 +255,11 @@
    "firstPublished": "2026-12-03T09:46:10+09:00",
    "unreferencedSince": "2026-12-04T12:23:25+09:00"
   },
+  "rates.46ee4e98.json": {
+   "dataset": "rates",
+   "sha256": "46ee4e981fb28e04c8500b579275a64d9a075d08376e93f4e1e86e384f3ab57a",
+   "firstPublished": "2026-12-07T20:50:49+09:00"
+  },
   "rates.75efa4a5.json": {
    "dataset": "rates",
    "sha256": "75efa4a5f8317fb7498d92643c0c2642533bf6fb6f09682ce52509904e9c39f1",
@@ -276,7 +281,8 @@
   "rates.e34c37e7.json": {
    "dataset": "rates",
    "sha256": "e34c37e773dfb88d23c636213ab5a049aeae3ce852e06d2c567a73eeb521f974",
-   "firstPublished": "2026-12-04T23:02:20+09:00"
+   "firstPublished": "2026-12-04T23:02:20+09:00",
+   "unreferencedSince": "2026-12-07T20:50:49+09:00"
   },
   "rates.ee33fb43.json": {
    "dataset": "rates",
