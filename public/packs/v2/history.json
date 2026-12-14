@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 174,
+ "lastSequence": 175,
  "files": {
   "advisories.1c32b3cb.json": {
    "dataset": "advisories",
@@ -164,6 +164,11 @@
    "firstPublished": "2026-12-11T20:12:03+09:00",
    "unreferencedSince": "2026-12-12T20:33:17+09:00"
   },
+  "kr-festivals.0f51fb55.json": {
+   "dataset": "kr-festivals",
+   "sha256": "0f51fb550eb3698a6f0fcad9fa30f013b3f1fb984f9b28e3eac982b5c421e704",
+   "firstPublished": "2026-12-14T17:16:51+09:00"
+  },
   "kr-festivals.100d4c10.json": {
    "dataset": "kr-festivals",
    "sha256": "100d4c1063e91c09fd4722a56720a48e40d2576bdeafce2c0e25e6cb81a9d20a",
@@ -179,7 +184,8 @@
   "kr-festivals.22e5f5fa.json": {
    "dataset": "kr-festivals",
    "sha256": "22e5f5fa4b2d6fa1dc1c21709d8f6aa7161c1623134fb762a35d22dd25d0a850",
-   "firstPublished": "2026-12-13T18:18:43+09:00"
+   "firstPublished": "2026-12-13T18:18:43+09:00",
+   "unreferencedSince": "2026-12-14T17:16:51+09:00"
   },
   "kr-festivals.2968747d.json": {
    "dataset": "kr-festivals",
@@ -243,7 +249,13 @@
   "kr-restaurants.d5182f7c.json": {
    "dataset": "kr-restaurants",
    "sha256": "d5182f7c6879dea393d146140fd612da2474c3d3c5157868f7135c0fe076ae39",
-   "firstPublished": "2026-12-13T18:18:43+09:00"
+   "firstPublished": "2026-12-13T18:18:43+09:00",
+   "unreferencedSince": "2026-12-14T17:16:51+09:00"
+  },
+  "kr-restaurants.edb86855.json": {
+   "dataset": "kr-restaurants",
+   "sha256": "edb86855dbda1c85459387012f3b14cc600975e32b632f899d239dc17ec84b2c",
+   "firstPublished": "2026-12-14T17:16:51+09:00"
   },
   "kr-restaurants.fad76ad6.json": {
    "dataset": "kr-restaurants",
@@ -254,7 +266,13 @@
   "local-apps-status.7883dfdf.json": {
    "dataset": "local-apps-status",
    "sha256": "7883dfdf906525e8d68178dbc24bc204bdb4e8b09f8bbcf202ddbb4bbf28f042",
-   "firstPublished": "2026-12-07T09:38:22+09:00"
+   "firstPublished": "2026-12-07T09:38:22+09:00",
+   "unreferencedSince": "2026-12-14T17:16:51+09:00"
+  },
+  "local-apps-status.c75fdcf1.json": {
+   "dataset": "local-apps-status",
+   "sha256": "c75fdcf1692a42bbbb272c69596e3a9d9d674551444e90fc6c6af2b0d3532ed0",
+   "firstPublished": "2026-12-14T17:16:51+09:00"
   },
   "local-apps.ce6406f1.json": {
    "dataset": "local-apps",
