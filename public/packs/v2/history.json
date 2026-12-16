@@ -272,12 +272,6 @@
    "firstPublished": "2026-12-10T00:09:58+09:00",
    "unreferencedSince": "2026-12-11T02:02:20+09:00"
   },
-  "rates.3be055b7.json": {
-   "dataset": "rates",
-   "sha256": "3be055b7b42fdba8f0c8e5e88b9b180a9da1428837d2d9166b7479f34f77528f",
-   "firstPublished": "2026-12-08T22:29:31+09:00",
-   "unreferencedSince": "2026-12-10T00:09:58+09:00"
-  },
   "rates.50eeb737.json": {
    "dataset": "rates",
    "sha256": "50eeb737f299e1defb26d4945d0a6695d9a6356a9267453754e92c09945e51f3",
