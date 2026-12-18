@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 186,
+ "lastSequence": 187,
  "files": {
   "advisories.1ec17bd9.json": {
    "dataset": "advisories",
@@ -96,6 +96,11 @@
    "sha256": "002c66c9d545b04ff3e66984b52180a3db0c3160e18c2ec02816058420be1297",
    "firstPublished": "2026-11-27T01:20:39+09:00"
   },
+  "entry.5ff5dd5a.json": {
+   "dataset": "entry",
+   "sha256": "5ff5dd5a9205314b67663b8f046546f189335fd0d0eba03b53c455ac3428e2c3",
+   "firstPublished": "2026-12-18T14:15:47+09:00"
+  },
   "entry.97fbca90.json": {
    "dataset": "entry",
    "sha256": "97fbca90257a4c1275f41bb9c43d36c6aa86e6a729e7513dab15cc5dc6a0deac",
@@ -111,7 +116,8 @@
   "entry.faed7c71.json": {
    "dataset": "entry",
    "sha256": "faed7c711c8b59c077099f1de42e828b77cb2b719e63926ead6cb5b7b6471454",
-   "firstPublished": "2026-12-15T19:02:07+09:00"
+   "firstPublished": "2026-12-15T19:02:07+09:00",
+   "unreferencedSince": "2026-12-18T14:15:47+09:00"
   },
   "holidays-kr.1679a227.json": {
    "dataset": "holidays-kr",
