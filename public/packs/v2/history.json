@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 192,
+ "lastSequence": 193,
  "files": {
   "advisories.028a07a3.json": {
    "dataset": "advisories",
@@ -14,12 +14,6 @@
    "sha256": "27b0d5359b28bddaa0bb53af8aec0b7e18f5771aac2b5fcea0d659ed383b66d5",
    "firstPublished": "2026-12-18T21:38:48+09:00",
    "unreferencedSince": "2026-12-19T20:58:52+09:00"
-  },
-  "advisories.3206fa86.json": {
-   "dataset": "advisories",
-   "sha256": "3206fa86023ba15b4a614d82bcf66557173e9744b201279d9a753b03bff6d3dc",
-   "firstPublished": "2026-12-13T07:04:24+09:00",
-   "unreferencedSince": "2026-12-13T22:22:46+09:00"
   },
   "advisories.42b2f67e.json": {
    "dataset": "advisories",
@@ -45,6 +39,11 @@
    "firstPublished": "2026-12-17T14:47:29+09:00",
    "unreferencedSince": "2026-12-18T07:01:26+09:00"
   },
+  "advisories.de95e70c.json": {
+   "dataset": "advisories",
+   "sha256": "de95e70c1cc0a8ebaba84397d9c1f565f35f94c1547b9d46bdd65d7da1404ab3",
+   "firstPublished": "2026-12-21T02:17:48+09:00"
+  },
   "advisories.e2513769.json": {
    "dataset": "advisories",
    "sha256": "e25137695070d73bcbd0afbbe52cb0dee5c3f4483ab6abc15aab09ab73211031",
@@ -54,7 +53,8 @@
   "advisories.e6f60c1b.json": {
    "dataset": "advisories",
    "sha256": "e6f60c1bbeab6cdda877a8defb28b68420b0c869dc2839af683725432e20063a",
-   "firstPublished": "2026-12-20T13:54:57+09:00"
+   "firstPublished": "2026-12-20T13:54:57+09:00",
+   "unreferencedSince": "2026-12-21T02:17:48+09:00"
   },
   "airports.99b1551a.json": {
    "dataset": "airports",
