@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "sequence": 193,
- "packVersion": "2026.12.21-0217",
- "publishedAt": "2026-12-21T02:17:48+09:00",
+ "sequence": 194,
+ "packVersion": "2026.12.21-0655",
+ "publishedAt": "2026-12-21T06:55:01+09:00",
  "minAppVersion": "1.0.0",
  "baseURL": "datasets/",
  "datasets": {
@@ -50,38 +50,38 @@
    "ttlHours": 168.0
   },
   "kr-festivals": {
-   "path": "kr-festivals.f84e8622.json",
-   "sha256": "f84e8622ecb25b16ae38b4bbb76db4031bc9837391ea1bdb10c3a1e564a88728",
-   "size": 22880,
+   "path": "kr-festivals.8b8cce0c.json",
+   "sha256": "8b8cce0c6086da09a7adee35e69bd62a5f0e7f54a3745106786dd98e6d1a70df",
+   "size": 22337,
    "schema": 1,
-   "dataAsOf": "2026-12-20T09:48:44+09:00",
+   "dataAsOf": "2026-12-21T07:12:53+09:00",
    "ttlHours": 24,
    "staleAfterHours": 168.0
   },
   "local-apps-status": {
-   "path": "local-apps-status.c75fdcf1.json",
-   "sha256": "c75fdcf1692a42bbbb272c69596e3a9d9d674551444e90fc6c6af2b0d3532ed0",
-   "size": 37099,
+   "path": "local-apps-status.bc3e2286.json",
+   "sha256": "bc3e22868c71e8588ac066b871f03276124b332448b891ae4c4d1145da7a7012",
+   "size": 37115,
    "schema": 1,
-   "dataAsOf": "2026-12-14T17:16:51+09:00",
+   "dataAsOf": "2026-12-21T06:55:01+09:00",
    "ttlHours": 168.0,
    "staleAfterHours": 504.0
   },
   "kr-restaurants": {
-   "path": "kr-restaurants.5a61972e.json",
-   "sha256": "5a61972e9427ebe353a39cac971a7c6465b8cbf4b2d09cb17c4167b8e95d3f75",
-   "size": 581433,
+   "path": "kr-restaurants.81d14ac1.json",
+   "sha256": "81d14ac11677fdb2df3c4791ae7feb68785d46a65c6e5ead84b76dbdd0853ff2",
+   "size": 583050,
    "schema": 1,
-   "dataAsOf": "2026-12-20T09:48:44+09:00",
+   "dataAsOf": "2026-12-21T07:12:53+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },
   "kr-attractions": {
-   "path": "kr-attractions.44b1c760.json",
-   "sha256": "44b1c760def6a3397862201fe0cc3efca72bc2e61d677cddd97b7d219310b382",
-   "size": 361312,
+   "path": "kr-attractions.b4f20f21.json",
+   "sha256": "b4f20f216a3925c5cb358af2cedc8f2a962ba898b6d3f3408f198bcc9754f6ca",
+   "size": 361018,
    "schema": 1,
-   "dataAsOf": "2026-12-20T09:48:44+09:00",
+   "dataAsOf": "2026-12-21T07:12:53+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },
