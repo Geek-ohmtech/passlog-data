@@ -296,12 +296,6 @@
    "firstPublished": "2026-12-15T02:45:14+09:00",
    "unreferencedSince": "2026-12-16T06:54:57+09:00"
   },
-  "rates.c932c3e2.json": {
-   "dataset": "rates",
-   "sha256": "c932c3e2aee55b0136e6b86c99a3be221667e0f51e9374467758f70adecce126",
-   "firstPublished": "2026-12-12T03:26:54+09:00",
-   "unreferencedSince": "2026-12-15T02:45:14+09:00"
-  },
   "taste-survey.a0470498.json": {
    "dataset": "taste-survey",
    "sha256": "a0470498cc172239bc17d9794fce044af0a16e0e4bd003f795cb51ce5582d47e",
