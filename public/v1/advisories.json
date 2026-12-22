@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22T22:55:52+09:00",
+ "asOf": "2026-12-23T08:01:24+09:00",
  "countries": {
   "AD": {
    "banned": false,
@@ -411,27 +411,38 @@
    "summaryKo": "1단계 여행유의"
   },
   "BF": {
-   "banned": false,
-   "baselineRank": 3.0,
+   "banned": true,
+   "baselineRank": 4.0,
    "baselineSpecial": false,
    "confidence": "high",
-   "level": 3,
-   "maxLevel": 3,
+   "level": 4,
+   "maxLevel": 4,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 1,
+   "mofaHistSeq": 2,
    "mofaNtnCd": "94",
    "mofaRaw": {
-    "3": "전 지역"
+    "3": "와가두구, 보보디울라소",
+    "4": "전 지역"
    },
-   "mofaRecordUpdated": "2025-11-07",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Burkina Faso",
    "nameKo": "부르키나파소",
-   "regions": [],
+   "regions": [
+    {
+     "level": 3,
+     "nameEn": null,
+     "nameKo": "와가두구, 보보디울라소",
+     "note": null,
+     "rank": 3.0,
+     "since": null,
+     "special": false
+    }
+   ],
    "sourceUrls": [
     "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
    "special": false,
-   "summaryKo": "3단계 출국권고"
+   "summaryKo": "대부분 지역 4단계 여행금지 · 일부 3단계 출국권고"
   },
   "BG": {
    "banned": false,
@@ -954,20 +965,20 @@
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 3,
+   "mofaHistSeq": 4,
    "mofaNtnCd": "212",
    "mofaRaw": {
     "2": "3단계 지정 지역을 제외한 지역",
-    "3": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역"
+    "3": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
    },
-   "mofaRecordUpdated": "2026-07-03",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Côte d'Ivoire",
    "nameKo": "코트디부아르",
    "regions": [
     {
      "level": 3,
      "nameEn": null,
-     "nameKo": "라이베리아ㆍ기니와 국경을 접한 서부 지역(뎅겔레 주, 몽타뉴 주, 바핑 주), 초로고(Tchologo), 붕카니(Bounkani) 지역",
+     "nameKo": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -1155,20 +1166,20 @@
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 2,
+   "mofaHistSeq": 4,
    "mofaNtnCd": "213",
    "mofaRaw": {
     "2": "3단계 지정 지역을 제외한 지역",
-    "3": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주"
+    "3": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주"
    },
-   "mofaRecordUpdated": "2026-10-20",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Colombia",
    "nameKo": "콜롬비아",
    "regions": [
     {
      "level": 3,
      "nameEn": null,
-     "nameKo": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주",
+     "nameKo": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -2716,7 +2727,6 @@
   },
   "KH": {
    "banned": false,
-   "baselineNote": "프놈펜(2026-03-06 2→1단계), 시엠립·앙코르(2025-12-04 2→1단계) 포함 나머지 전역 1단계.",
    "baselineRank": 1.0,
    "baselineSpecial": false,
    "confidence": "high",
@@ -2775,18 +2785,53 @@
    "level": 1,
    "maxLevel": 3,
    "mofaContinent": "동남아시아",
-   "mofaHistSeq": 23,
+   "mofaHistSeq": 24,
    "mofaNtnCd": "259",
    "mofaRaw": {
     "1": "2·3 단계 발령 지역 외 전 지역",
-    "2": "시하누크빌 주",
-    "3": "캄보디아-태국 국경 50km 이내,시하누크빌 시 ,캄폿 주 보코산 지역, 바벳 시, 포이펫 시"
+    "2": "시하누크빌 주,바벳 시",
+    "3": "캄보디아-태국 국경 50km 이내,캄폿 주 보코산 지역, 포이펫 시"
    },
-   "mofaRecordUpdated": "2026-07-10",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Cambodia",
    "nameKo": "캄보디아",
-   "notes": "2026-10-19 현재 캄보디아에 여행금지(4단계) 지역은 없음. 3단계 5곳·2단계 1곳이 남아 있음. (추천 제외 여부는 앱의 사용자 설정 '추천에서 뺄 나라'가 정한다 — 기본값 KH)",
    "regions": [
+    {
+     "level": 2,
+     "match": {
+      "bbox": [
+       10.35,
+       103.25,
+       10.95,
+       104.0
+      ],
+      "names": [
+       "Preah Sihanouk"
+      ],
+      "type": "admin1"
+     },
+     "nameEn": null,
+     "nameKo": "시하누크빌 주",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    },
+    {
+     "level": 2,
+     "match": {
+      "lat": 11.065,
+      "lon": 106.165,
+      "radiusKm": 12,
+      "type": "point"
+     },
+     "nameEn": null,
+     "nameKo": "바벳 시",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    },
     {
      "level": 3,
      "match": {
@@ -2808,26 +2853,11 @@
       "type": "borderBuffer",
       "with": "TH"
      },
-     "nameEn": "Within 50 km of the Cambodia–Thailand border (parts of Koh Kong, Pursat, Battambang, Pailin, Banteay Meanchey, Oddar Meanchey, Preah Vihear)",
+     "nameEn": null,
      "nameKo": "캄보디아-태국 국경 50km 이내",
-     "note": "2025-12-10 17:00 KST 태-캄 무력충돌 재발로 3단계. 2026-06-30 접경 7개 주 특별여행주의보는 해제됐지만 50km 이내 3단계는 유지.",
+     "note": null,
      "rank": 3.0,
-     "since": "2025-12-10",
-     "special": false
-    },
-    {
-     "level": 3,
-     "match": {
-      "lat": 10.627,
-      "lon": 103.522,
-      "radiusKm": 12,
-      "type": "point"
-     },
-     "nameEn": "Sihanoukville City (Preah Sihanouk)",
-     "nameKo": "시하누크빌 시",
-     "note": "주 전체가 2025-10-16 3단계 → 2026-06-30 주는 2단계로 내렸지만 시는 3단계 유지.",
-     "rank": 3.0,
-     "since": "2025-10-16",
+     "since": null,
      "special": false
     },
     {
@@ -2838,26 +2868,11 @@
       "radiusKm": 15,
       "type": "point"
      },
-     "nameEn": "Bokor Mountain area (Preah Monivong Bokor NP), Kampot",
+     "nameEn": null,
      "nameKo": "캄폿 주 보코산 지역",
-     "note": "2025-09-16 특별여행주의보 → 2025-10-16 00:00 4단계(여행금지) → 2026-07-09 3단계로 하향(제55차 여권정책협의회).",
+     "note": null,
      "rank": 3.0,
-     "since": "2026-07-09",
-     "special": false
-    },
-    {
-     "level": 3,
-     "match": {
-      "lat": 11.065,
-      "lon": 106.165,
-      "radiusKm": 12,
-      "type": "point"
-     },
-     "nameEn": "Bavet City (Svay Rieng, Vietnam border)",
-     "nameKo": "바벳 시",
-     "note": "2025-10-16 4단계 → 2026-07-09 3단계.",
-     "rank": 3.0,
-     "since": "2026-07-09",
+     "since": null,
      "special": false
     },
     {
@@ -2868,47 +2883,19 @@
       "radiusKm": 12,
       "type": "point"
      },
-     "nameEn": "Poipet City (Banteay Meanchey, Thai border)",
+     "nameEn": null,
      "nameKo": "포이펫 시",
-     "note": "2025-10-16 4단계 → 2026-07-09 3단계. 국경 50km 이내 3단계와도 겹침.",
+     "note": null,
      "rank": 3.0,
-     "since": "2026-07-09",
-     "special": false
-    },
-    {
-     "level": 2,
-     "match": {
-      "bbox": [
-       10.35,
-       103.25,
-       10.95,
-       104.0
-      ],
-      "names": [
-       "Preah Sihanouk"
-      ],
-      "type": "admin1"
-     },
-     "nameEn": "Preah Sihanouk Province (KH-18)",
-     "nameKo": "시하누크빌 주",
-     "note": "2025-10-16 3단계 → 2026-06-30 18:00 2단계(시하누크빌 시 제외).",
-     "rank": 2.0,
-     "since": "2026-06-30",
+     "since": null,
      "special": false
     }
    ],
    "sourceUrls": [
-    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376523",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376728",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376761",
-    "https://www.0404.go.kr/bbs/travelAlertAjmt/ATC0000000048306/detail",
-    "https://www.0404.go.kr/bbs/travelAlertAjmt/ATC0000000048565/detail",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377409"
+    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
    "special": false,
-   "summaryKo": "대부분 지역 1단계 여행유의 · 일부 3단계 출국권고 · 일부 2단계 여행자제",
-   "verifiedNote": "2026-10-19 07:34 KST 0404 국가 페이지: 여행유의 '2․3 단계 발령 지역 외 전 지역' / 여행자제 '시하누크빌 주' / 출국권고 '캄보디아-태국 국경 50km 이내, 시하누크빌 시, 캄폿 주 보코산 지역, 바벳 시, 포이펫 시'. 안전공지 목록상 07-10 이후 경보 변경 없음."
+   "summaryKo": "대부분 지역 1단계 여행유의 · 일부 3단계 출국권고 · 일부 2단계 여행자제"
   },
   "KI": {
    "banned": false,
@@ -3942,31 +3929,20 @@
    "level": 4,
    "maxLevel": 4,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 1,
+   "mofaHistSeq": 2,
    "mofaNtnCd": "27",
    "mofaRaw": {
-    "3": "니아메",
-    "4": "수도 니아메 제외 전 지역"
+    "4": "전 지역"
    },
-   "mofaRecordUpdated": "2025-11-07",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Niger",
    "nameKo": "니제르",
-   "regions": [
-    {
-     "level": 3,
-     "nameEn": null,
-     "nameKo": "니아메",
-     "note": null,
-     "rank": 3.0,
-     "since": null,
-     "special": false
-    }
-   ],
+   "regions": [],
    "sourceUrls": [
     "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
    "special": false,
-   "summaryKo": "대부분 지역 4단계 여행금지 · 일부 3단계 출국권고"
+   "summaryKo": "4단계 여행금지"
   },
   "NG": {
    "banned": false,
@@ -4793,16 +4769,18 @@
   },
   "PT": {
    "banned": false,
-   "baselineRank": 0.0,
+   "baselineRank": 1.0,
    "baselineSpecial": false,
    "confidence": "high",
-   "level": 0,
-   "maxLevel": 0,
+   "level": 1,
+   "maxLevel": 1,
    "mofaContinent": "유럽",
-   "mofaHistSeq": 0,
+   "mofaHistSeq": 1,
    "mofaNtnCd": "244",
-   "mofaRaw": {},
-   "mofaRecordUpdated": "2025-05-22",
+   "mofaRaw": {
+    "1": "전 지역"
+   },
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Portugal",
    "nameKo": "포르투갈",
    "regions": [],
@@ -4810,7 +4788,7 @@
     "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
    "special": false,
-   "summaryKo": "경보 없음"
+   "summaryKo": "1단계 여행유의"
   },
   "PW": {
    "banned": false,
@@ -6307,22 +6285,31 @@
    "level": 3,
    "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 4,
+   "mofaHistSeq": 6,
    "mofaNtnCd": "85",
    "mofaRaw": {
-    "3": "전 지역"
+    "2": "트루히요,포르투게사,라라,팔콘,야라쿠이,카라보보,코헤데스,메리다,미란다,수도지구,바르가스,안소아테기,아라과 주 일부",
+    "3": "2단계를 제외한 전 지역"
    },
-   "mofaRecordUpdated": "2026-07-09",
+   "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Venezuela",
    "nameKo": "베네수엘라",
-   "notes": "2025-11-21 4개 주 여행금지 → 2026-07-09 해제, 전역 3단계.",
-   "regions": [],
+   "regions": [
+    {
+     "level": 2,
+     "nameEn": null,
+     "nameKo": "트루히요,포르투게사,라라,팔콘,야라쿠이,카라보보,코헤데스,메리다,미란다,수도지구,바르가스,안소아테기,아라과 주 일부",
+     "note": null,
+     "rank": 2.0,
+     "since": null,
+     "special": false
+    }
+   ],
    "sourceUrls": [
-    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377409"
+    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
    "special": false,
-   "summaryKo": "3단계 출국권고"
+   "summaryKo": "대부분 지역 3단계 출국권고 · 일부 2단계 여행자제"
   },
   "VN": {
    "banned": false,
@@ -6604,15 +6591,15 @@
    "special": false
   },
   "algarve": {
-   "basis": "포르투갈 · 이 지역에 내려진 여행경보 없음",
+   "basis": "포르투갈 기본 단계 · 이 지역에 따로 내려진 상향 경보 없음",
    "confidence": "high",
    "countryCode": "PT",
    "lat": 37.1028,
-   "level": 0,
+   "level": 1,
    "lon": -8.6728,
    "nameKo": "알가르브(라고스)",
    "needsReview": false,
-   "rank": 0.0,
+   "rank": 1.0,
    "regionRefs": [],
    "since": null,
    "special": false
@@ -7218,7 +7205,7 @@
    "needsReview": true,
    "rank": 2.0,
    "regionRefs": [
-    "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주"
+    "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주"
    ],
    "since": null,
    "special": false
@@ -8776,15 +8763,15 @@
    "special": false
   },
   "lisbon": {
-   "basis": "포르투갈 · 이 지역에 내려진 여행경보 없음",
+   "basis": "포르투갈 기본 단계 · 이 지역에 따로 내려진 상향 경보 없음",
    "confidence": "high",
    "countryCode": "PT",
    "lat": 38.7223,
-   "level": 0,
+   "level": 1,
    "lon": -9.1393,
    "nameKo": "리스본",
    "needsReview": false,
-   "rank": 0.0,
+   "rank": 1.0,
    "regionRefs": [],
    "since": null,
    "special": false
@@ -8916,15 +8903,15 @@
    "special": false
   },
   "madeira": {
-   "basis": "포르투갈 · 이 지역에 내려진 여행경보 없음",
+   "basis": "포르투갈 기본 단계 · 이 지역에 따로 내려진 상향 경보 없음",
    "confidence": "high",
    "countryCode": "PT",
    "lat": 32.6669,
-   "level": 0,
+   "level": 1,
    "lon": -16.9241,
    "nameKo": "마데이라",
    "needsReview": false,
-   "rank": 0.0,
+   "rank": 1.0,
    "regionRefs": [],
    "since": null,
    "special": false
@@ -9858,15 +9845,15 @@
    "special": false
   },
   "porto": {
-   "basis": "포르투갈 · 이 지역에 내려진 여행경보 없음",
+   "basis": "포르투갈 기본 단계 · 이 지역에 따로 내려진 상향 경보 없음",
    "confidence": "high",
    "countryCode": "PT",
    "lat": 41.1579,
-   "level": 0,
+   "level": 1,
    "lon": -8.6291,
    "nameKo": "포르투",
    "needsReview": false,
-   "rank": 0.0,
+   "rank": 1.0,
    "regionRefs": [],
    "since": null,
    "special": false
@@ -10390,15 +10377,15 @@
    "special": false
   },
   "sintra": {
-   "basis": "포르투갈 · 이 지역에 내려진 여행경보 없음",
+   "basis": "포르투갈 기본 단계 · 이 지역에 따로 내려진 상향 경보 없음",
    "confidence": "high",
    "countryCode": "PT",
    "lat": 38.8029,
-   "level": 0,
+   "level": 1,
    "lon": -9.3817,
    "nameKo": "신트라",
    "needsReview": false,
-   "rank": 0.0,
+   "rank": 1.0,
    "regionRefs": [],
    "since": null,
    "special": false
@@ -11207,7 +11194,7 @@
   "RE": "FR",
   "VI": "US"
  },
- "rawSnapshotSha256": "5b94de75b1a4bc18d06ac7acc21be3211393b7afab1ee95191a0a3354454d4db",
+ "rawSnapshotSha256": "41a6c663cc733ae78e5ded6cf6973f664de2a633bc5f8db8131b0084ebba27d3",
  "restrictions": {
   "reviewedAt": "2026-10-20",
   "special": {

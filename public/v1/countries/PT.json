@@ -7,15 +7,15 @@
   "note": "180일 중 90일 / 외교관여권 소지자 : 협정 \\n 관용여권 소지자 : 협정 \\n 일반여권 소지자 : 협정"
  },
  "advisory": {
-  "level": 0,
+  "level": 1,
   "special": false,
   "banned": false,
   "note": null,
-  "maxLevel": 0,
-  "regionsSummary": "경보 없음"
+  "maxLevel": 1,
+  "regionsSummary": "1단계 여행유의"
  },
  "sources": [
   "외교부 해외안전여행"
  ],
- "generatedAt": "2026-10-22T13:40:25+09:00"
+ "generatedAt": "2026-12-23T08:01:21+09:00"
 }
