@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T08:01:24+09:00",
+ "asOf": "2026-12-23T22:42:09+09:00",
  "countries": {
   "AD": {
    "banned": false,
@@ -418,11 +418,11 @@
    "level": 4,
    "maxLevel": 4,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 2,
+   "mofaHistSeq": 3,
    "mofaNtnCd": "94",
    "mofaRaw": {
     "3": "와가두구, 보보디울라소",
-    "4": "전 지역"
+    "4": "3단계 지정 지역 외 전 지역"
    },
    "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Burkina Faso",
@@ -965,10 +965,10 @@
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 4,
+   "mofaHistSeq": 5,
    "mofaNtnCd": "212",
    "mofaRaw": {
-    "2": "3단계 지정 지역을 제외한 지역",
+    "2": "3단계 지정 지역 외 전 지역",
     "3": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
    },
    "mofaRecordUpdated": "2026-12-23",
@@ -1166,11 +1166,11 @@
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 4,
+   "mofaHistSeq": 5,
    "mofaNtnCd": "213",
    "mofaRaw": {
-    "2": "3단계 지정 지역을 제외한 지역",
-    "3": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주"
+    "2": "3단계 지정 지역 외 전 지역",
+    "3": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
    },
    "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Colombia",
@@ -1179,7 +1179,7 @@
     {
      "level": 3,
      "nameEn": null,
-     "nameKo": "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주",
+     "nameKo": "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -2785,12 +2785,12 @@
    "level": 1,
    "maxLevel": 3,
    "mofaContinent": "동남아시아",
-   "mofaHistSeq": 24,
+   "mofaHistSeq": 26,
    "mofaNtnCd": "259",
    "mofaRaw": {
-    "1": "2·3 단계 발령 지역 외 전 지역",
-    "2": "시하누크빌 주,바벳 시",
-    "3": "캄보디아-태국 국경 50km 이내,캄폿 주 보코산 지역, 포이펫 시"
+    "1": "2단계 3단계 발령 지역 외 전역&nbsp;&nbsp;",
+    "2": "시하누크빌주(시하누크빌시 포함), 바벳시",
+    "3": "캄보디아-태국 국경 50km 이내, 보코산 지역, 포이펫시"
    },
    "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Cambodia",
@@ -2798,20 +2798,8 @@
    "regions": [
     {
      "level": 2,
-     "match": {
-      "bbox": [
-       10.35,
-       103.25,
-       10.95,
-       104.0
-      ],
-      "names": [
-       "Preah Sihanouk"
-      ],
-      "type": "admin1"
-     },
      "nameEn": null,
-     "nameKo": "시하누크빌 주",
+     "nameKo": "시하누크빌주(시하누크빌시 포함)",
      "note": null,
      "rank": 2.0,
      "since": null,
@@ -2826,7 +2814,7 @@
       "type": "point"
      },
      "nameEn": null,
-     "nameKo": "바벳 시",
+     "nameKo": "바벳시",
      "note": null,
      "rank": 2.0,
      "since": null,
@@ -2862,14 +2850,8 @@
     },
     {
      "level": 3,
-     "match": {
-      "lat": 10.627,
-      "lon": 104.026,
-      "radiusKm": 15,
-      "type": "point"
-     },
      "nameEn": null,
-     "nameKo": "캄폿 주 보코산 지역",
+     "nameKo": "보코산 지역",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -2884,7 +2866,7 @@
       "type": "point"
      },
      "nameEn": null,
-     "nameKo": "포이펫 시",
+     "nameKo": "포이펫시",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -6285,11 +6267,11 @@
    "level": 3,
    "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 6,
+   "mofaHistSeq": 7,
    "mofaNtnCd": "85",
    "mofaRaw": {
-    "2": "트루히요,포르투게사,라라,팔콘,야라쿠이,카라보보,코헤데스,메리다,미란다,수도지구,바르가스,안소아테기,아라과 주 일부",
-    "3": "2단계를 제외한 전 지역"
+    "2": "수도구(카라카스), 미란다주, 라과이아주, 카라보보주, 야라쿠이주, 팔콘주, 라라주, 코헤데스주, 포르투게사주, 트루히요주, 메리다주, 누에바에스파르타주, 안소아테기주",
+    "3": "2단계 지정 지역 외 전 지역"
    },
    "mofaRecordUpdated": "2026-12-23",
    "nameEn": "Venezuela",
@@ -6298,7 +6280,7 @@
     {
      "level": 2,
      "nameEn": null,
-     "nameKo": "트루히요,포르투게사,라라,팔콘,야라쿠이,카라보보,코헤데스,메리다,미란다,수도지구,바르가스,안소아테기,아라과 주 일부",
+     "nameKo": "수도구(카라카스), 미란다주, 라과이아주, 카라보보주, 야라쿠이주, 팔콘주, 라라주, 코헤데스주, 포르투게사주, 트루히요주, 메리다주, 누에바에스파르타주, 안소아테기주",
      "note": null,
      "rank": 2.0,
      "since": null,
@@ -7205,7 +7187,7 @@
    "needsReview": true,
    "rank": 2.0,
    "regionRefs": [
-    "베네수엘라 국경지역 20km/ 에콰도르 국경지역 20km / 바예델카우카 주(깔리 시 제외)/ 아라우카 주, 카우카 주/(*는 일부: 안티오키아 주*, 초코 주*/ 카케타 주*) / 노르떼 데 산딴데르(Norte de Santander) 주 / 세사르 주"
+    "베네수엘라 국경 20km, 에콰도르 국경 20km, 바예델카우바주(깔리시 제외), 아라우카주, 카우카주, 안티오키아주 일부, 초코주 일부, 카케타주 일부, 노르떼데산딴데르주, 세사르주"
    ],
    "since": null,
    "special": false
@@ -10356,9 +10338,11 @@
    "level": 1,
    "lon": 103.8448,
    "nameKo": "시엠립",
-   "needsReview": false,
+   "needsReview": true,
    "rank": 1.0,
-   "regionRefs": [],
+   "regionRefs": [
+    "보코산 지역"
+   ],
    "since": null,
    "special": false
   },
@@ -11194,7 +11178,7 @@
   "RE": "FR",
   "VI": "US"
  },
- "rawSnapshotSha256": "41a6c663cc733ae78e5ded6cf6973f664de2a633bc5f8db8131b0084ebba27d3",
+ "rawSnapshotSha256": "ea377e1fb7310517880ac3c9fd38763ba5161b83d0a74aaea869f606b5e588af",
  "restrictions": {
   "reviewedAt": "2026-10-20",
   "special": {

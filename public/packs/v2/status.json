@@ -1,11 +1,12 @@
 {
  "schemaVersion": 1,
- "checkedAt": "2026-12-23T17:56:30+09:00",
+ "checkedAt": "2026-12-23T22:42:04+09:00",
  "event": "schedule",
- "schedule": "25 2,5 * * 1-5",
+ "schedule": "17 */6 * * *",
  "offline": false,
  "selected": [
-  "rates",
+  "advisories",
+  "entry",
   "travel-guide",
   "airline-baggage",
   "checklist-rules",
@@ -21,21 +22,19 @@
   "airports",
   "destinations"
  ],
- "sequence": 202,
- "publishedAt": "2026-12-23T17:56:30+09:00",
+ "sequence": 203,
+ "publishedAt": "2026-12-23T22:42:04+09:00",
  "datasets": {
   "advisories": {
-   "state": "failed",
-   "message": "RuntimeError: 0404 여행경보를 읽지 못했거나 단계가 한꺼번에 많이 바뀌어 이전 파일 유지 (advisories.py 경고 참고)",
-   "lastSuccessAt": "2026-12-23T08:01:21+09:00",
-   "consecutiveFailures": 1,
-   "dataAsOf": "2026-12-23T08:01:24+09:00"
+   "state": "updated",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
+   "consecutiveFailures": 0,
+   "dataAsOf": "2026-12-23T22:42:09+09:00"
   },
   "entry": {
-   "state": "failed",
-   "message": "RuntimeError: GET 실패: https://apis.data.go.kr/1262000/EntranceVisaService2/getEntranceVisaList2 (<urlopen error timed out>)",
-   "lastSuccessAt": "2026-12-23T08:01:21+09:00",
-   "consecutiveFailures": 1,
+   "state": "unchanged",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
+   "consecutiveFailures": 0,
    "dataAsOf": "2026-12-22T00:07:27+09:00"
   },
   "rates": {
@@ -64,43 +63,43 @@
    "warnings": [
     "번들 사진이 1.2 부터 있어 minAppVersion=1.2"
    ],
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "countries": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "checklist-rules": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "checklist-template": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "kr-places": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "travel-phrases": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "local-apps": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T21:59:33+09:00"
   },
@@ -112,31 +111,31 @@
   },
   "dining-links": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "airports": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "dish-wiki": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "taste-survey": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "destination-climate": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-23T17:56:30+09:00",
+   "lastSuccessAt": "2026-12-23T22:42:04+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
