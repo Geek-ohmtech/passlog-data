@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-24T14:58:50+09:00",
+ "asOf": "2026-12-24T22:46:54+09:00",
  "countries": {
   "AD": {
    "banned": false,
@@ -965,20 +965,20 @@
    "level": 2,
    "maxLevel": 3,
    "mofaContinent": "아프리카",
-   "mofaHistSeq": 5,
+   "mofaHistSeq": 6,
    "mofaNtnCd": "212",
    "mofaRaw": {
     "2": "3단계 지정 지역 외 전 지역",
-    "3": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게"
+    "3": "폴롱, 텡그렐라, 음뱅게, 출로고, 분카니"
    },
-   "mofaRecordUpdated": "2026-12-23",
+   "mofaRecordUpdated": "2026-12-24",
    "nameEn": "Côte d'Ivoire",
    "nameKo": "코트디부아르",
    "regions": [
     {
      "level": 3,
      "nameEn": null,
-     "nameKo": "뎅겔레주, 몽타뉴주, 초로고, 붕카니, 텡그렐라, 음벵게",
+     "nameKo": "폴롱, 텡그렐라, 음뱅게, 출로고, 분카니",
      "note": null,
      "rank": 3.0,
      "since": null,
@@ -11178,7 +11178,7 @@
   "RE": "FR",
   "VI": "US"
  },
- "rawSnapshotSha256": "ea377e1fb7310517880ac3c9fd38763ba5161b83d0a74aaea869f606b5e588af",
+ "rawSnapshotSha256": "a079f5ac94e86a9aaed8c545f5e546f71d633205b3b2e2d7068c0eb4679661e2",
  "restrictions": {
   "reviewedAt": "2026-10-20",
   "special": {
