@@ -27,12 +27,6 @@
    "firstPublished": "2026-12-22T22:55:49+09:00",
    "unreferencedSince": "2026-12-23T08:01:21+09:00"
   },
-  "advisories.42b2f67e.json": {
-   "dataset": "advisories",
-   "sha256": "42b2f67ef7ae58bc44598b3e1a363ad8269174d2e35ffc1888f4a4f468920385",
-   "firstPublished": "2026-12-18T07:01:26+09:00",
-   "unreferencedSince": "2026-12-18T21:38:48+09:00"
-  },
   "advisories.58c86db2.json": {
    "dataset": "advisories",
    "sha256": "58c86db26ac29d643351821f272bd12dff220d76f2d6dee4512da9481c19ccb5",
