@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 208,
+ "lastSequence": 209,
  "files": {
   "advisories.028a07a3.json": {
    "dataset": "advisories",
@@ -255,12 +255,6 @@
    "firstPublished": "2026-12-18T17:33:24+09:00",
    "unreferencedSince": "2026-12-21T18:18:26+09:00"
   },
-  "rates.4dea6579.json": {
-   "dataset": "rates",
-   "sha256": "4dea65791395223db48298471e3640635a4e74efffadbcfc4007cd97fb36bb75",
-   "firstPublished": "2026-12-17T17:40:04+09:00",
-   "unreferencedSince": "2026-12-18T17:33:24+09:00"
-  },
   "rates.7524033b.json": {
    "dataset": "rates",
    "sha256": "7524033b66530bc0d45ad8b90abf441931be51be61d538bef6b986008cdc2ee3",
@@ -273,6 +267,11 @@
    "firstPublished": "2026-12-22T18:17:33+09:00",
    "unreferencedSince": "2026-12-23T17:56:30+09:00"
   },
+  "rates.85ac9edd.json": {
+   "dataset": "rates",
+   "sha256": "85ac9edd876f22fb3197a9f48acd0debbc33889f995b114d383f404056e8ff11",
+   "firstPublished": "2026-12-25T18:16:15+09:00"
+  },
   "rates.93d5ad2c.json": {
    "dataset": "rates",
    "sha256": "93d5ad2c5e995c499a2f31b8a45b9d3b2d11db03241679a9e834e9752252f606",
@@ -282,7 +281,8 @@
   "rates.b7f1a18b.json": {
    "dataset": "rates",
    "sha256": "b7f1a18bb9a5cec601a6bfaf40d0fcb978a967fe2acaaa29a90c34331a0f7228",
-   "firstPublished": "2026-12-24T18:03:16+09:00"
+   "firstPublished": "2026-12-24T18:03:16+09:00",
+   "unreferencedSince": "2026-12-25T18:16:15+09:00"
   },
   "taste-survey.a0470498.json": {
    "dataset": "taste-survey",
