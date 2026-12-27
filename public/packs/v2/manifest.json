@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "sequence": 215,
- "packVersion": "2026.12.28-0712",
- "publishedAt": "2026-12-28T07:12:48+09:00",
+ "sequence": 216,
+ "packVersion": "2026.12.28-0739",
+ "publishedAt": "2026-12-28T07:39:17+09:00",
  "minAppVersion": "1.0.0",
  "baseURL": "datasets/",
  "datasets": {
@@ -50,11 +50,11 @@
    "ttlHours": 168.0
   },
   "kr-festivals": {
-   "path": "kr-festivals.0d0d89f8.json",
-   "sha256": "0d0d89f8741ffba0edee1b5542350f185e7bb579427e49c790c74167ecfff686",
-   "size": 24940,
+   "path": "kr-festivals.fbe1e2fe.json",
+   "sha256": "fbe1e2feb34a1e7f8884408ff934f5aafc33490955c80c3ca2eda31b2b0ae516",
+   "size": 22463,
    "schema": 1,
-   "dataAsOf": "2026-12-27T10:04:28+09:00",
+   "dataAsOf": "2026-12-28T07:43:33+09:00",
    "ttlHours": 24,
    "staleAfterHours": 168.0
   },
@@ -68,20 +68,20 @@
    "staleAfterHours": 504.0
   },
   "kr-restaurants": {
-   "path": "kr-restaurants.bc96f5d3.json",
-   "sha256": "bc96f5d3befbc083d9712211db41c72613bbe7b7c0ef41b7443a9792de09f0a1",
-   "size": 583105,
+   "path": "kr-restaurants.a023fb7e.json",
+   "sha256": "a023fb7e3883ecfda655ef7a4ed165c062939f884d43c1c6d089fbe743165e1f",
+   "size": 583253,
    "schema": 1,
-   "dataAsOf": "2026-12-27T10:04:28+09:00",
+   "dataAsOf": "2026-12-28T07:43:33+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },
   "kr-attractions": {
-   "path": "kr-attractions.6b3e1cd0.json",
-   "sha256": "6b3e1cd0caac889fa177b7951388d1911588dcefc1705b426dd0476f47c5b7a5",
-   "size": 360968,
+   "path": "kr-attractions.3e1337c3.json",
+   "sha256": "3e1337c371a9ed654292c86c78d71880577b580ae58d8e9f449453fab7f56177",
+   "size": 360983,
    "schema": 1,
-   "dataAsOf": "2026-12-27T10:04:28+09:00",
+   "dataAsOf": "2026-12-28T07:43:33+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },
