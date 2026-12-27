@@ -1,14 +1,8 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 213,
+ "lastSequence": 214,
  "files": {
-  "advisories.028a07a3.json": {
-   "dataset": "advisories",
-   "sha256": "028a07a30831aa5c385f0ed5de4463d7e39287f7d17371d96e865327a6957eec",
-   "firstPublished": "2026-12-19T20:58:52+09:00",
-   "unreferencedSince": "2026-12-20T13:54:57+09:00"
-  },
   "advisories.12f748a0.json": {
    "dataset": "advisories",
    "sha256": "12f748a0c42d8754007bc7dc928cc9199a23d957b551c5cf0295020434eaeecb",
@@ -48,7 +42,8 @@
   "advisories.a22efa04.json": {
    "dataset": "advisories",
    "sha256": "a22efa04a4cc479ca04692334fdb18cdc525c7df773f565d15ce0eba94d63850",
-   "firstPublished": "2026-12-26T21:57:05+09:00"
+   "firstPublished": "2026-12-26T21:57:05+09:00",
+   "unreferencedSince": "2026-12-27T14:39:37+09:00"
   },
   "advisories.a816d517.json": {
    "dataset": "advisories",
@@ -61,6 +56,11 @@
    "sha256": "c89478682b66ce060e9273e392c112cc10d0a450f274662a86f5f709b72862fd",
    "firstPublished": "2026-12-23T22:42:04+09:00",
    "unreferencedSince": "2026-12-24T14:58:47+09:00"
+  },
+  "advisories.cf600946.json": {
+   "dataset": "advisories",
+   "sha256": "cf60094607e90b212242963424f3f61b7d035a9340bdef7fb6d33961ce299400",
+   "firstPublished": "2026-12-27T14:39:37+09:00"
   },
   "advisories.de95e70c.json": {
    "dataset": "advisories",
@@ -117,13 +117,19 @@
   "entry.03980570.json": {
    "dataset": "entry",
    "sha256": "03980570762ef164ce819ad1a439d682f0c0ee51ceb6b22c1353b9628ce76915",
-   "firstPublished": "2026-12-24T07:53:10+09:00"
+   "firstPublished": "2026-12-24T07:53:10+09:00",
+   "unreferencedSince": "2026-12-27T14:39:37+09:00"
   },
   "entry.5ff5dd5a.json": {
    "dataset": "entry",
    "sha256": "5ff5dd5a9205314b67663b8f046546f189335fd0d0eba03b53c455ac3428e2c3",
    "firstPublished": "2026-12-18T14:15:47+09:00",
    "unreferencedSince": "2026-12-22T00:07:27+09:00"
+  },
+  "entry.9bb1197e.json": {
+   "dataset": "entry",
+   "sha256": "9bb1197ef61eee2c33bcc4c131fddd8a6692bbb7eba17744607351363ab6e961",
+   "firstPublished": "2026-12-27T14:39:37+09:00"
   },
   "entry.a9503cc6.json": {
    "dataset": "entry",
