@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 212,
+ "lastSequence": 213,
  "files": {
   "advisories.028a07a3.json": {
    "dataset": "advisories",
@@ -147,16 +147,16 @@
    "firstPublished": "2026-12-20T09:10:30+09:00",
    "unreferencedSince": "2026-12-21T06:55:01+09:00"
   },
-  "kr-attractions.47fe8551.json": {
+  "kr-attractions.6b3e1cd0.json": {
    "dataset": "kr-attractions",
-   "sha256": "47fe8551dc171877ac3262ca053281ba0c6eec3ed85d6549283c7c737e88e13d",
-   "firstPublished": "2026-12-18T10:02:16+09:00",
-   "unreferencedSince": "2026-12-20T09:10:30+09:00"
+   "sha256": "6b3e1cd0caac889fa177b7951388d1911588dcefc1705b426dd0476f47c5b7a5",
+   "firstPublished": "2026-12-27T10:03:27+09:00"
   },
   "kr-attractions.830c29cb.json": {
    "dataset": "kr-attractions",
    "sha256": "830c29cbfafe7463f9cd654347fa627bec1569012fbc6e9a885e497635f02c10",
-   "firstPublished": "2026-12-26T10:51:40+09:00"
+   "firstPublished": "2026-12-26T10:51:40+09:00",
+   "unreferencedSince": "2026-12-27T10:03:27+09:00"
   },
   "kr-attractions.b4f20f21.json": {
    "dataset": "kr-attractions",
@@ -176,17 +176,16 @@
    "firstPublished": "2026-12-23T10:49:07+09:00",
    "unreferencedSince": "2026-12-26T10:51:40+09:00"
   },
+  "kr-festivals.0d0d89f8.json": {
+   "dataset": "kr-festivals",
+   "sha256": "0d0d89f8741ffba0edee1b5542350f185e7bb579427e49c790c74167ecfff686",
+   "firstPublished": "2026-12-27T10:03:27+09:00"
+  },
   "kr-festivals.3224145a.json": {
    "dataset": "kr-festivals",
    "sha256": "3224145a9363564c3644475ca20a153077ec98100509233d03d98c5e3fc16fdd",
    "firstPublished": "2026-12-23T10:49:07+09:00",
    "unreferencedSince": "2026-12-26T10:51:40+09:00"
-  },
-  "kr-festivals.657a22e5.json": {
-   "dataset": "kr-festivals",
-   "sha256": "657a22e57f6cf6aaebc5ff8ee8840a6a80166748cf36004b7d0be0b43603814c",
-   "firstPublished": "2026-12-18T10:02:16+09:00",
-   "unreferencedSince": "2026-12-20T09:10:30+09:00"
   },
   "kr-festivals.8b8cce0c.json": {
    "dataset": "kr-festivals",
@@ -203,7 +202,8 @@
   "kr-festivals.cf7b7362.json": {
    "dataset": "kr-festivals",
    "sha256": "cf7b73623b13cdad8e37b61c21a74613c268ef179efac74c36b0b949a64b9d97",
-   "firstPublished": "2026-12-26T10:51:40+09:00"
+   "firstPublished": "2026-12-26T10:51:40+09:00",
+   "unreferencedSince": "2026-12-27T10:03:27+09:00"
   },
   "kr-festivals.f84e8622.json": {
    "dataset": "kr-festivals",
@@ -234,22 +234,22 @@
    "firstPublished": "2026-12-21T06:55:01+09:00",
    "unreferencedSince": "2026-12-22T11:54:52+09:00"
   },
+  "kr-restaurants.bc96f5d3.json": {
+   "dataset": "kr-restaurants",
+   "sha256": "bc96f5d3befbc083d9712211db41c72613bbe7b7c0ef41b7443a9792de09f0a1",
+   "firstPublished": "2026-12-27T10:03:27+09:00"
+  },
   "kr-restaurants.c370770c.json": {
    "dataset": "kr-restaurants",
    "sha256": "c370770c26946dce8288430454b6c251132feaba8fea35b6bc4905f13a1492d2",
-   "firstPublished": "2026-12-26T10:51:40+09:00"
+   "firstPublished": "2026-12-26T10:51:40+09:00",
+   "unreferencedSince": "2026-12-27T10:03:27+09:00"
   },
   "kr-restaurants.cc0f4478.json": {
    "dataset": "kr-restaurants",
    "sha256": "cc0f4478dabfaf018ffdea2800eac27ffd9bf46cf7d47357fb331241ef9b218f",
    "firstPublished": "2026-12-22T11:54:52+09:00",
    "unreferencedSince": "2026-12-23T10:49:07+09:00"
-  },
-  "kr-restaurants.d1c34f61.json": {
-   "dataset": "kr-restaurants",
-   "sha256": "d1c34f6193a771c0cad99124ae755ec60cb114867e0bde87153b84e54fd1dac8",
-   "firstPublished": "2026-12-18T10:02:16+09:00",
-   "unreferencedSince": "2026-12-20T09:10:30+09:00"
   },
   "local-apps-status.bc3e2286.json": {
    "dataset": "local-apps-status",
