@@ -1,8 +1,8 @@
 {
  "schemaVersion": 2,
- "sequence": 216,
- "packVersion": "2026.12.28-0739",
- "publishedAt": "2026-12-28T07:39:17+09:00",
+ "sequence": 217,
+ "packVersion": "2026.12.28-1044",
+ "publishedAt": "2026-12-28T10:44:16+09:00",
  "minAppVersion": "1.0.0",
  "baseURL": "datasets/",
  "datasets": {
@@ -68,20 +68,20 @@
    "staleAfterHours": 504.0
   },
   "kr-restaurants": {
-   "path": "kr-restaurants.a023fb7e.json",
-   "sha256": "a023fb7e3883ecfda655ef7a4ed165c062939f884d43c1c6d089fbe743165e1f",
-   "size": 583253,
+   "path": "kr-restaurants.eee28c83.json",
+   "sha256": "eee28c83cfc1c54f4aeb5d971e402470a449ac6e8e333170bbc4d74e6beb6f3b",
+   "size": 583177,
    "schema": 1,
-   "dataAsOf": "2026-12-28T07:43:33+09:00",
+   "dataAsOf": "2026-12-28T10:44:49+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },
   "kr-attractions": {
-   "path": "kr-attractions.3e1337c3.json",
-   "sha256": "3e1337c371a9ed654292c86c78d71880577b580ae58d8e9f449453fab7f56177",
+   "path": "kr-attractions.12d5f1d7.json",
+   "sha256": "12d5f1d76dddf398dcc3b1bc6cb6985cc557ded329f8b2858addf4e32d1fbe73",
    "size": 360983,
    "schema": 1,
-   "dataAsOf": "2026-12-28T07:43:33+09:00",
+   "dataAsOf": "2026-12-28T10:44:49+09:00",
    "ttlHours": 24,
    "staleAfterHours": 720.0
   },

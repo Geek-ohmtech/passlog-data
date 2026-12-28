@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 216,
+ "lastSequence": 217,
  "files": {
   "advisories.10920509.json": {
    "dataset": "advisories",
@@ -147,10 +147,16 @@
    "sha256": "2abebb0c3a64609d3ce6bb7640e017d0d2aed9f7e6990de3ad01ef860c7804fe",
    "firstPublished": "2026-10-26T06:13:59+09:00"
   },
+  "kr-attractions.12d5f1d7.json": {
+   "dataset": "kr-attractions",
+   "sha256": "12d5f1d76dddf398dcc3b1bc6cb6985cc557ded329f8b2858addf4e32d1fbe73",
+   "firstPublished": "2026-12-28T10:44:16+09:00"
+  },
   "kr-attractions.3e1337c3.json": {
    "dataset": "kr-attractions",
    "sha256": "3e1337c371a9ed654292c86c78d71880577b580ae58d8e9f449453fab7f56177",
-   "firstPublished": "2026-12-28T07:39:17+09:00"
+   "firstPublished": "2026-12-28T07:39:17+09:00",
+   "unreferencedSince": "2026-12-28T10:44:16+09:00"
   },
   "kr-attractions.6b3e1cd0.json": {
    "dataset": "kr-attractions",
@@ -237,7 +243,8 @@
   "kr-restaurants.a023fb7e.json": {
    "dataset": "kr-restaurants",
    "sha256": "a023fb7e3883ecfda655ef7a4ed165c062939f884d43c1c6d089fbe743165e1f",
-   "firstPublished": "2026-12-28T07:39:17+09:00"
+   "firstPublished": "2026-12-28T07:39:17+09:00",
+   "unreferencedSince": "2026-12-28T10:44:16+09:00"
   },
   "kr-restaurants.bc96f5d3.json": {
    "dataset": "kr-restaurants",
@@ -256,6 +263,11 @@
    "sha256": "cc0f4478dabfaf018ffdea2800eac27ffd9bf46cf7d47357fb331241ef9b218f",
    "firstPublished": "2026-12-22T11:54:52+09:00",
    "unreferencedSince": "2026-12-23T10:49:07+09:00"
+  },
+  "kr-restaurants.eee28c83.json": {
+   "dataset": "kr-restaurants",
+   "sha256": "eee28c83cfc1c54f4aeb5d971e402470a449ac6e8e333170bbc4d74e6beb6f3b",
+   "firstPublished": "2026-12-28T10:44:16+09:00"
   },
   "local-apps-status.bc3e2286.json": {
    "dataset": "local-apps-status",
