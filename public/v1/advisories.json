@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28T07:12:51+09:00",
+ "asOf": "2026-12-29T07:23:40+09:00",
  "countries": {
   "AD": {
    "banned": false,
@@ -1217,8 +1217,8 @@
   },
   "CU": {
    "banned": false,
-   "baselineRank": 2.5,
-   "baselineSpecial": true,
+   "baselineRank": 3.0,
+   "baselineSpecial": false,
    "confidence": "high",
    "history": [
     {
@@ -1242,29 +1242,23 @@
      "source": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377546"
     }
    ],
-   "level": 2,
-   "levelInferred": true,
-   "maxLevel": 2,
+   "level": 3,
+   "maxLevel": 3,
    "mofaContinent": "중남미",
-   "mofaHistSeq": 3,
+   "mofaHistSeq": 4,
    "mofaNtnCd": "327",
    "mofaRaw": {
-    "special": "전 지역"
+    "3": "전 지역"
    },
-   "mofaRecordUpdated": "2026-05-19",
+   "mofaRecordUpdated": "2026-12-28",
    "nameEn": "Cuba",
    "nameKo": "쿠바",
    "regions": [],
    "sourceUrls": [
-    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert",
-    "https://www.0404.go.kr/travelAlert/apntStatus/specialTravelCutn",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=376905",
-    "https://www.0404.go.kr/bbs/travelAlertAjmt/ATC0000000048514/detail",
-    "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377546"
+    "https://www.0404.go.kr/travelAlert/apntStatus/stepTravelAlert"
    ],
-   "special": true,
-   "specialScope": "all",
-   "summaryKo": "전역 특별여행주의보"
+   "special": false,
+   "summaryKo": "3단계 출국권고"
   },
   "CV": {
    "banned": false,
@@ -11178,7 +11172,7 @@
   "RE": "FR",
   "VI": "US"
  },
- "rawSnapshotSha256": "a079f5ac94e86a9aaed8c545f5e546f71d633205b3b2e2d7068c0eb4679661e2",
+ "rawSnapshotSha256": "ede02ca4e81068198c7e0c789c54e7006a9f94395b34d43d687d150ac8489b84",
  "restrictions": {
   "reviewedAt": "2026-10-20",
   "special": {
