@@ -1,12 +1,11 @@
 {
  "schemaVersion": 1,
- "checkedAt": "2026-12-30T15:14:57+09:00",
+ "checkedAt": "2026-12-30T18:39:14+09:00",
  "event": "schedule",
- "schedule": "17 */6 * * *",
+ "schedule": "25 2,5 * * 1-5",
  "offline": false,
  "selected": [
-  "advisories",
-  "entry",
+  "rates",
   "travel-guide",
   "airline-baggage",
   "checklist-rules",
@@ -22,8 +21,8 @@
   "airports",
   "destinations"
  ],
- "sequence": 221,
- "publishedAt": "2026-12-30T04:55:02+09:00",
+ "sequence": 222,
+ "publishedAt": "2026-12-30T18:39:14+09:00",
  "datasets": {
   "advisories": {
    "state": "failed",
@@ -41,9 +40,9 @@
   },
   "rates": {
    "state": "updated",
-   "lastSuccessAt": "2026-12-29T18:48:00+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
-   "dataAsOf": "2026-12-29"
+   "dataAsOf": "2026-12-30"
   },
   "holidays-kr": {
    "state": "unchanged",
@@ -62,43 +61,43 @@
    "warnings": [
     "번들 사진이 1.2 부터 있어 minAppVersion=1.2"
    ],
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "countries": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "checklist-rules": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "checklist-template": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "kr-places": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "travel-phrases": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "local-apps": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T21:59:33+09:00"
   },
@@ -111,31 +110,31 @@
   },
   "dining-links": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "airports": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "dish-wiki": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
   "taste-survey": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-10-20T11:02:22+09:00"
   },
   "destination-climate": {
    "state": "unchanged",
-   "lastSuccessAt": "2026-12-30T15:14:57+09:00",
+   "lastSuccessAt": "2026-12-30T18:39:14+09:00",
    "consecutiveFailures": 0,
    "dataAsOf": "2026-11-27T01:20:39+09:00"
   },
