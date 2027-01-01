@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "note": "참조가 끊긴 해시 파일은 unreferencedSince 7일 뒤 지운다 (build_pack.py)",
- "lastSequence": 228,
+ "lastSequence": 229,
  "files": {
   "advisories.10920509.json": {
    "dataset": "advisories",
@@ -258,19 +258,14 @@
   "rates.601bdbb3.json": {
    "dataset": "rates",
    "sha256": "601bdbb33fa929c7c70f822b4e5397224386c5917978ec6bdbde57a77d2292c0",
-   "firstPublished": "2026-12-31T18:39:28+09:00"
+   "firstPublished": "2026-12-31T18:39:28+09:00",
+   "unreferencedSince": "2027-01-01T18:57:52+09:00"
   },
   "rates.85ac9edd.json": {
    "dataset": "rates",
    "sha256": "85ac9edd876f22fb3197a9f48acd0debbc33889f995b114d383f404056e8ff11",
    "firstPublished": "2026-12-25T18:16:15+09:00",
    "unreferencedSince": "2026-12-28T19:01:28+09:00"
-  },
-  "rates.b7f1a18b.json": {
-   "dataset": "rates",
-   "sha256": "b7f1a18bb9a5cec601a6bfaf40d0fcb978a967fe2acaaa29a90c34331a0f7228",
-   "firstPublished": "2026-12-24T18:03:16+09:00",
-   "unreferencedSince": "2026-12-25T18:16:15+09:00"
   },
   "rates.c23c1242.json": {
    "dataset": "rates",
@@ -283,6 +278,11 @@
    "sha256": "d0144d00300c83cb5279c38646d2c2f884050df405864aea34e9f37af7fd600a",
    "firstPublished": "2026-12-29T18:48:00+09:00",
    "unreferencedSince": "2026-12-30T18:39:14+09:00"
+  },
+  "rates.dd98397f.json": {
+   "dataset": "rates",
+   "sha256": "dd98397fbb929af7f471536080527cbaa1ec2ffeb95b005239ffcaf4234f747e",
+   "firstPublished": "2027-01-01T18:57:52+09:00"
   },
   "taste-survey.a0470498.json": {
    "dataset": "taste-survey",
